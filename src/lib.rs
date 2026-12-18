@@ -1,3 +1,4 @@
+#![allow(clippy::chunks_exact_to_as_chunks, clippy::manual_is_multiple_of)]
 //! ms-crtd — AD-CS certificate template parser and ESC1-ESC15 static analyser.
 //!
 //! # Scope
