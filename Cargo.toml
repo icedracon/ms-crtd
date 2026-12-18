@@ -7,7 +7,6 @@ authors = ["zevs"]
 description = "AD CS certificate-template parser and Certified Pre-Owned ESC1-ESC15 static-analysis engine"
 readme = "README.md"
 repository = "https://github.com/icedracon/ms-crtd"
-homepage = "https://github.com/icedracon/ms-crtd"
 documentation = "https://docs.rs/ms-crtd"
 keywords = ["active-directory", "adcs", "certificate-template", "esc", "kerberos"]
 categories = ["authentication", "parser-implementations"]
